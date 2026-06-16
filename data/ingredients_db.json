@@ -1,1 +1,62 @@
- 
+{
+    "sugar": {
+        "risk": "moderate",
+        "penalty": 1,
+        "category": "sweetener",
+        "reason": "high consumption linked to diabetes and obesity"
+    },
+    "red 40": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "artificial color",
+        "reason": "linked to hyperactivity in children"
+    },
+    "sodium benzoate": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "preservative",
+        "reason": "may cause allergic reactions"
+    },
+    "aspartame": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "artificial sweetener",
+        "reason": "controversial links to neurological effects"
+    },
+    "high fructose corn syrup": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "sweetener",
+        "reason": "strongly linked to obesity and diabetes"
+    },
+    "monosodium glutamate": {
+        "risk": "moderate",
+        "penalty": 2,
+        "category": "flavor enhancer",
+        "reason": "may cause headaches and nausea in sensitive individuals"
+    },
+    "sodium nitrate": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "preservative",
+        "reason": "linked to increased cancer risk"
+    },
+    "potassium bromate": {
+        "risk": "high",
+        "penalty": 3,
+        "category": "additive",
+        "reason": "banned in many countries, possible carcinogen"
+    },
+    "carrageenan": {
+        "risk": "moderate",
+        "penalty": 2,
+        "category": "thickener",
+        "reason": "may cause inflammation and digestive issues"
+    },
+    "water": {
+        "risk": "safe",
+        "penalty": 0,
+        "category": "base",
+        "reason": "no health concerns"
+    }
+}
